@@ -7,6 +7,7 @@ export const siteConfig = {
   steamUrl: 'https://store.steampowered.com/app/2378230/Neo_Junk_City/',
   supportEmail: '16bitjosh@gmail.com',
   social: [
+    { href: 'https://dropcodex.com/', label: 'DropCodex Hub' },
     { href: 'http://nefariouslair.com/neo-junk-city-press-kit/', label: 'Press kit' },
     { href: 'http://www.nefariouslair.com/', label: 'Nefarious Lair' },
     { href: 'https://discord.gg/nefarious', label: 'Discord' },
